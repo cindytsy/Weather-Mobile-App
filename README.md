@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Weather Forecasting is a mobile application built with React Native and Expo. The app allows users to search for weather information by city name or use their current location to view real-time weather data. It is designed to provide a simple, clean, and user-friendly way to check current weather conditions and upcoming forecasts.
+World Weather is a mobile application built with React Native and Expo. The app allows users to search for weather information by city name or use their current location to view real-time weather data. It is designed to provide a simple, clean, and user-friendly way to check current weather conditions and upcoming forecasts.
 
 This project was created to demonstrate mobile app development skills, API integration, component-based design, and responsive user interface design using React Native.
 
@@ -25,7 +25,7 @@ This project was created to demonstrate mobile app development skills, API integ
 - React Native
 - Expo
 - Expo Router
-- JavaScript
+- JavaScript/ TypeScript
 - OpenWeatherMap API
 - AsyncStorage
 - Expo Location
